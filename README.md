@@ -7,6 +7,12 @@ Tradução não-oficial para **Português do Brasil (PT-BR)** de *Lord of Arcana
 ## Aviso Legal
 Este repositório **não** contém arquivos originais do jogo, ISOs ou assets protegidos por direitos autorais. Ele contém apenas os scripts em Python, o manifesto de imagens e os arquivos CSV de tradução.
 
+## Screenshots
+
+| Menu Principal | Aviso de Save | Cutscene de Abertura |
+| :---: | :---: | :---: |
+| ![Menu Principal](screenshots/main_menu.jpg) | ![Aviso de Save](screenshots/save_prompt.jpg) | ![Cutscene de Abertura](screenshots/opening_cutscene.jpg) |
+
 ## ISO Base (Original)
 - **Título:** `Lord of Arcana` (`Lord of Arcana (Europe) (En,Fr,De,Es).iso`)
 - **Disc ID:** `ULES01507`
