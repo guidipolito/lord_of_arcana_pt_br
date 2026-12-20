@@ -1,0 +1,23 @@
+# Original and rebuilt copyrighted game files (never commit!)
+*.iso
+*.cso
+*.xdelta
+*.ppf
+*.RZL
+*.RZP
+*.MES
+*.TEX
+*.SFO
+*.PBP
+*.PRX
+*.PMF
+
+# Working directories & extracted original assets
+work/
+images_to_translate/
+images_translated/
+
+# Python / OS junk
+__pycache__/
+*.pyc
+.DS_Store
